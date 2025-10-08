@@ -1,0 +1,2 @@
+# .env file for storing sensitive information like API keys
+.env
